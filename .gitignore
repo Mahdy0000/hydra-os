@@ -1,0 +1,16 @@
+# Build output
+*.o
+kernel.elf
+hydra.iso
+iso/boot/kernel.elf
+
+# Bochs and serial logs
+com1.out
+bochs.out
+*.log
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
